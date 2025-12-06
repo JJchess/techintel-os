@@ -1,0 +1,9 @@
+{
+  "crons": [
+    {
+      "path": "/api/cron/update-briefing",
+      "schedule": "0 12 * * *"
+    }
+  ]
+}
+
